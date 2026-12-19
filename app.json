@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Swipe That",
+    "slug": "swipe-that",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0E11",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.swipethat.app"
+    },
+    "android": {
+      "package": "com.swipethat.app",
+      "backgroundColor": "#0D0E11",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0E11",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Swipe That to access your photos so you can review and declutter your gallery.",
+          "savePhotosPermission": "Allow Swipe That to manage your photos.",
+          "isAccessMediaLocationEnabled": false,
+          "granularPermissions": ["photo"]
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
